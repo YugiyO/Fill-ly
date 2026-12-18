@@ -51,7 +51,7 @@ export function parseProject(text: string): ProjectFile {
   } catch {
     throw new Error('This file is not valid JSON.')
   }
-  if (!p || p.app !== 'lineart-colorizer') throw new Error('This is not a Lineart Colorizer project file.')
+  if (!p || p.app !== 'lineart-colorizer') throw new Error('This is not a Fill-ly project file.')
   if (p.version !== 1) throw new Error(`Unsupported project version: ${String(p.version)}.`)
   if (typeof p.lineArt !== 'string' || !p.doc || !Array.isArray(p.doc.colors)) throw new Error('The project file is incomplete.')
   return p

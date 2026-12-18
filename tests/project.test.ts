@@ -25,6 +25,6 @@ describe('project file', () => {
   })
   it('rejects other files with a readable message', () => {
     expect(() => parseProject('not json')).toThrow(/not valid JSON/)
-    expect(() => parseProject('{"hello":1}')).toThrow(/not a Lineart Colorizer/)
+    expect(() => parseProject('{"hello":1}')).toThrow(/not a Fill-ly project/)
   })
 })

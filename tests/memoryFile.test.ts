@@ -26,7 +26,7 @@ it('round-trips a memory through a file', () => {
 
 it('rejects other files with a readable message', () => {
   expect(() => parseMemory('nope')).toThrow(/not valid JSON/)
-  expect(() => parseMemory('{"app":"x"}')).toThrow(/not a Lineart Colorizer memory/)
+  expect(() => parseMemory('{"app":"x"}')).toThrow(/not a Fill-ly memory/)
   const ok = JSON.parse(serializeMemory(mem([[1, 0, 0]], [1], Source.Manual)))
   expect(() => parseMemory(JSON.stringify({ ...ok, colors: [1, 2] }))).toThrow(/incomplete/)
   expect(() => parseMemory(JSON.stringify({ ...ok, vecs: 'AAAA' }))).toThrow(/damaged/)

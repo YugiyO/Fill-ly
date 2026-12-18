@@ -33,7 +33,7 @@ export const serializeMemory = (mem: MemoryExamples): string => {
 export function parseMemory(text: string): MemoryExamples {
   let f: MemoryFile
   try { f = JSON.parse(text) } catch { throw new Error('This file is not valid JSON.') }
-  if (!f || f.app !== 'lineart-colorizer-memory') throw new Error('This is not a Lineart Colorizer memory file.')
+  if (!f || f.app !== 'lineart-colorizer-memory') throw new Error('This is not a Fill-ly memory file.')
   if (f.version !== 1) throw new Error(`Unsupported memory file version: ${String(f.version)}.`)
   const n = Array.isArray(f.colors) ? f.colors.length : -1
   if (!Number.isInteger(f.dim) || f.dim < 1 || n < 0 || !Array.isArray(f.sources) || f.sources.length !== n || typeof f.vecs !== 'string')

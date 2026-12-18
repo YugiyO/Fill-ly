@@ -1,4 +1,4 @@
-# Line Art Auto Base-Color Tool: Project Plan
+# Fill-ly: Line Art Auto Base-Color Tool, Project Plan
 
 Use this file as the project brief for Claude Code in VSCode. Put it in the repo root. You can also copy the "Context for Claude Code" section into `CLAUDE.md`.
 
