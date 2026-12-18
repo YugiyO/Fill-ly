@@ -28,3 +28,5 @@ Fill-ly is a static site, so any static host works. On Cloudflare (Workers & Pag
 `public/_headers` sets security and cache headers. The app is served from the site root, so no base path is needed.
 
 Cloudflare allows at most 25 MiB per file. onnxruntime-web's 25.6 MiB wasm is therefore left out of `dist/` (see `vite.config.ts`); transformers.js loads it from the jsDelivr CDN at runtime anyway.
+
+Push to `develop` for a preview build; production deploys from `main`.
