@@ -170,6 +170,8 @@ function App() {
 
   return (
     <div style={{ padding: 16, display: 'grid', gap: 12, fontSize: 14 }}>
+      <div style={{ display: 'flex', alignItems: 'baseline', gap: 16, flexWrap: 'wrap' }}>
+      <h1 style={{ margin: 0, fontSize: 20, letterSpacing: 0.3 }} title="Fill-ly: flat base colors for line art">Fill-ly</h1>
       <AppMenuBar
         status={projectNote}
         hasRegions={!!regions}
@@ -185,6 +187,7 @@ function App() {
         onReferenceColors={exportAllColors}
         onImportPalette={() => paletteInput.current?.click()}
       />
+      </div>
       <SaveBadge state={autosave.state} file={linkedName} />
       {autosave.found && (
         <div role="status" style={{ display: 'flex', gap: 8, alignItems: 'center', padding: '6px 10px', border: '1px solid #4c8dff', borderRadius: 6 }}>
